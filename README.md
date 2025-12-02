@@ -70,6 +70,7 @@ Technologies Used : HTML , CSS , ChatGPT
 Team Members : 
    1. Mandava Jahnavi Nitheesha
    2. Merla Sri Veda Sai
+   3. Raja Rajeswari Durga Pavani Bommana
 
 Project Link : https://fastidious-daifuku-e933bb.netlify.app/
 
